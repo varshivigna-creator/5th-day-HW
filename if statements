@@ -1,0 +1,6 @@
+num=25
+if num >25:
+    print(num,"wear light clothes")
+
+if num<25:
+    print ("wear tight clothes")
